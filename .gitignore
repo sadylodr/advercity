@@ -81,6 +81,6 @@ yarn-error.*
 # Secret/API Keys
 # Это КРАЙНЕ ВАЖНО, так как app.json может содержать ваш Google Maps API Key
 # и другие токены, которые не должны попасть в публичный репозиторий.
-app.local.json
+app.json
 .env
 .env.local
