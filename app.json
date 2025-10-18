@@ -16,7 +16,7 @@
     "ios": {
       "supportsTablet": true,
       "config": {
-        "googleMapsApiKey": "AIzaSyDRHw32XgV4eMnsvabSYa0l3pMzluiXy7A"
+        "googleMapsApiKey": ""
       }
     },
     "android": {
@@ -28,7 +28,7 @@
       "predictiveBackGestureEnabled": false,
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyDRHw32XgV4eMnsvabSYa0l3pMzluiXy7A"
+          "apiKey": ""
         }
       },
       "package": "com.skov1n.advercitydev"
