@@ -14,7 +14,10 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "config": {
+        "googleMapsApiKey": "AIzaSyDRHw32XgV4eMnsvabSYa0l3pMzluiXy7A"
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -22,7 +25,13 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDRHw32XgV4eMnsvabSYa0l3pMzluiXy7A"
+        }
+      },
+      "package": "com.skov1n.advercitydev"
     },
     "web": {
       "bundler": "metro",
