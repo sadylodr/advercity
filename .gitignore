@@ -39,3 +39,48 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Exclusions for React Native / Node
+/node_modules
+/package-lock.json
+/yarn.lock
+/npm-debug.log*
+/coverage
+
+# Exclusions for Expo / EAS Build
+# expo-router cache
+/.expo/
+/.expo-shared/
+
+# Build artifacts and caches
+/web-build/
+/dist/
+/cache/
+
+# Android Native Exclusions (After expo prebuild/EAS)
+/android/.gradle
+/android/build
+/android/app/build
+/android/app/.cxx
+/android/local.properties
+/android/.idea
+/android/captures
+/android/gradle-wrapper/gradle-wrapper.jar
+/android/bin/
+
+# iOS Native Exclusions (After expo prebuild/EAS)
+/ios/Pods
+/ios/.xcode.env.local
+/ios/build
+/ios/DerivedData
+
+# IDE and Editor Exclusions
+.vscode/
+.idea/
+
+# Secret/API Keys
+# Это КРАЙНЕ ВАЖНО, так как app.json может содержать ваш Google Maps API Key
+# и другие токены, которые не должны попасть в публичный репозиторий.
+app.local.json
+.env
+.env.local
